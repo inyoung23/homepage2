@@ -1,0 +1,6 @@
+{
+  "name": "인영짱 소개 페이지",
+  "description": "인영짱의 밝고 깔끔한 한 장짜리 자기소개 페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
